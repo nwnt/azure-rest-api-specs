@@ -1,6 +1,6 @@
 # ContainerServiceFleet
 
-> see https://aka.ms/autorest
+> see <https://aka.ms/autorest>
 
 ## This is the AutoRest configuration file for ContainerServiceFleet
 
@@ -27,14 +27,14 @@ These are the global settings for the ContainerServices API.
 
 ```yaml
 openapi-type: arm
-tag: package-2025-08-01-preview
+tag: 2025-08-01-preview
 ```
 
-### Tag: package-2025-08-01-preview
+### Tag: 2025-08-01-preview
 
-These settings apply only when `--tag=package-2025-08-01-preview` is specified on the command line.
+These settings apply only when `--tag=2025-08-01-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2025-08-01-preview'
+```yaml $(tag) == '2025-08-01-preview'
 input-file:
   - preview/2025-08-01-preview/fleets.json
 suppressions:
@@ -60,11 +60,11 @@ suppressions:
     reason: MatchLabels are a key/value map that is passed through to the underlying Kubernetes model.
 ```
 
-### Tag: package-2025-04-01-preview
+### Tag: 2025-04-01-preview
 
-These settings apply only when `--tag=package-2025-04-01-preview` is specified on the command line.
+These settings apply only when `--tag=2025-04-01-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2025-04-01-preview'
+```yaml $(tag) == '2025-04-01-preview'
 input-file:
   - preview/2025-04-01-preview/fleets.json
 suppressions:
@@ -78,101 +78,101 @@ suppressions:
     reason: Labels are a key/value map that is passed through to the underlying Kubernetes model.
 ```
 
-### Tag: package-2025-03-01
+### Tag: 2025-03-01
 
-These settings apply only when `--tag=package-2025-03-01` is specified on the command line.
+These settings apply only when `--tag=2025-03-01` is specified on the command line.
 
-```yaml $(tag) == 'package-2025-03-01'
+```yaml $(tag) == '2025-03-01'
 input-file:
   - stable/2025-03-01/fleets.json
 ```
 
-### Tag: package-2024-05-preview
+### Tag: 2024-05-preview
 
-These settings apply only when `--tag=package-2024-05-preview` is specified on the command line.
+These settings apply only when `--tag=2024-05-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2024-05-preview'
+```yaml $(tag) == '2024-05-preview'
 input-file:
   - preview/2024-05-02-preview/fleets.json
 ```
 
-### Tag: package-2024-04
+### Tag: 2024-04
 
-These settings apply only when `--tag=package-2024-04` is specified on the command line.
+These settings apply only when `--tag=2024-04` is specified on the command line.
 
-```yaml $(tag) == 'package-2024-04'
+```yaml $(tag) == '2024-04'
 input-file:
   - stable/2024-04-01/fleets.json
 ```
 
-### Tag: package-2024-02-preview
+### Tag: 2024-02-preview
 
-These settings apply only when `--tag=package-2024-02-preview` is specified on the command line.
+These settings apply only when `--tag=2024-02-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2024-02-preview'
+```yaml $(tag) == '2024-02-preview'
 input-file:
   - preview/2024-02-02-preview/fleets.json
 ```
 
-### Tag: package-2023-10
+### Tag: 2023-10
 
-These settings apply only when `--tag=package-2023-10` is specified on the command line.
+These settings apply only when `--tag=2023-10` is specified on the command line.
 
-```yaml $(tag) == 'package-2023-10'
+```yaml $(tag) == '2023-10'
 input-file:
   - stable/2023-10-15/fleets.json
 ```
 
-### Tag: package-2023-08-preview
+### Tag: 2023-08-preview
 
-These settings apply only when `--tag=package-2023-08-preview` is specified on the command line.
+These settings apply only when `--tag=2023-08-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2023-08-preview'
+```yaml $(tag) == '2023-08-preview'
 input-file:
   - preview/2023-08-15-preview/fleets.json
 ```
 
-### Tag: package-2023-06-preview
+### Tag: 2023-06-preview
 
-These settings apply only when `--tag=package-2023-06-preview` is specified on the command line.
+These settings apply only when `--tag=2023-06-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2023-06-preview'
+```yaml $(tag) == '2023-06-preview'
 input-file:
   - preview/2023-06-15-preview/fleets.json
 ```
 
-### Tag: package-2023-03-preview
+### Tag: 2023-03-preview
 
-These settings apply only when `--tag=package-2023-03-preview` is specified on the command line.
+These settings apply only when `--tag=2023-03-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2023-03-preview'
+```yaml $(tag) == '2023-03-preview'
 input-file:
   - preview/2023-03-15-preview/fleets.json
 ```
 
-### Tag: package-2022-09-preview
+### Tag: 2022-09-preview
 
-These settings apply only when `--tag=package-2022-09-preview` is specified on the command line.
+These settings apply only when `--tag=2022-09-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2022-09-preview'
+```yaml $(tag) == '2022-09-preview'
 input-file:
   - preview/2022-09-02-preview/fleets.json
 ```
 
-### Tag: package-2022-07-preview
+### Tag: 2022-07-preview
 
-These settings apply only when `--tag=package-2022-07-preview` is specified on the command line.
+These settings apply only when `--tag=2022-07-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2022-07-preview'
+```yaml $(tag) == '2022-07-preview'
 input-file:
   - preview/2022-07-02-preview/fleets.json
 ```
 
-### Tag: package-2022-06-preview
+### Tag: 2022-06-preview
 
-These settings apply only when `--tag=package-2022-06-preview` is specified on the command line.
+These settings apply only when `--tag=2022-06-preview` is specified on the command line.
 
-```yaml $(tag) == 'package-2022-06-preview'
+```yaml $(tag) == '2022-06-preview'
 input-file:
   - preview/2022-06-02-preview/fleets.json
 ```
@@ -197,7 +197,7 @@ swagger-to-sdk:
   - repo: azure-powershell
 ```
 
-## C#
+## C
 
 See configuration in [readme.csharp.md](./readme.csharp.md)
 
